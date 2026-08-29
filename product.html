@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="page-title">Product — AURA MENSWEAR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="announce">FREE SHIPPING PAN-INDIA ON ORDERS OVER ₹1999 &nbsp;•&nbsp; <span>COD AVAILABLE — NEW DROP LIVE NOW</span></div>
+
+<header class="site">
+  <nav class="nav">
+    <a href="index.html" class="logo"><span class="cut"></span>AURA<span style="color:#FF4D1C">MENSWEAR</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="shop.html">Polos</a></li>
+      <li><a href="shop.html">Hoodies</a></li>
+      <li><a href="product.html">New Arrivals</a></li>
+    </ul>
+    <div class="nav-icons">
+      <a href="shop.html" class="icon-btn" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></a>
+      <a href="cart.html" class="icon-btn" aria-label="Cart"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count js-cart-count">2</span></a>
+      <button class="burger" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+    </div>
+  </nav>
+</header>
+
+<div class="page-head" style="padding:26px 0;">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html" style="color:#A8A49C">Home</a> / <a href="shop.html" style="color:#A8A49C">Shop</a> / <span class="orange" id="crumb-cat">Product</span></div>
+  </div>
+</div>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="product-view">
+      <!-- GALLERY -->
+      <div>
+        <div class="gallery-main"><img id="main-img" src="" alt=""></div>
+        <div class="gallery-thumbs" id="thumbs"></div>
+      </div>
+
+      <!-- INFO -->
+      <div>
+        <div class="p-cat" id="p-cat">Category</div>
+        <h1 class="p-title" id="p-title">Product Name</h1>
+        <div class="p-rating">
+          <span class="stars">★★★★★</span>
+          <span>4.8 (126 reviews)</span>
+        </div>
+        <div class="p-price" id="p-price">₹0</div>
+        <p class="p-desc" id="p-desc">Description</p>
+
+        <div class="opt-block">
+          <div class="opt-label"><span>Colour</span><span class="sel" id="color-sel-label">—</span></div>
+          <div class="swatch-row" id="color-options"></div>
+        </div>
+
+        <div class="opt-block">
+          <div class="opt-label"><span>Size</span><span class="sel">
+            <a href="#" style="color:#FF4D1C; text-decoration:underline;">Size Guide</a>
+          </span></div>
+          <div class="size-row" id="size-options"></div>
+        </div>
+
+        <div class="qty-row">
+          <div class="qty-box">
+            <button id="qty-minus" aria-label="Decrease quantity">−</button>
+            <span id="qty-val">1</span>
+            <button id="qty-plus" aria-label="Increase quantity">+</button>
+          </div>
+          <div class="stock-note">In Stock — Ships in 2–4 days</div>
+        </div>
+
+        <div class="action-row">
+          <button class="btn btn-dark" id="add-cart-btn">Add to Cart</button>
+          <button class="btn btn-primary" id="buy-now-btn">Buy Now</button>
+        </div>
+
+        <div class="meta-list">
+          <div><b>SKU</b><span id="p-sku">FW-0001</span></div>
+          <div><b>Category</b><span id="p-cat2">—</span></div>
+          <div><b>Material</b><span>95% Cotton, 5% Elastane</span></div>
+          <div><b>Care</b><span>Machine wash cold, tumble dry low</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TABS -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="desc">Description</button>
+      <button class="tab-btn" data-tab="details">Additional Info</button>
+      <button class="tab-btn" data-tab="reviews">Reviews (126)</button>
+    </div>
+    <div class="tab-panel active" id="tab-desc">
+      <p id="tab-desc-text">Full description goes here.</p>
+    </div>
+    <div class="tab-panel" id="tab-details">
+      <p><b>Fit:</b> True to size, model is 6'0" wearing size M.<br>
+      <b>Fabric weight:</b> 220–380gsm depending on style.<br>
+      <b>Origin:</b> Designed in-house, ethically manufactured.<br>
+      <b>Sizing:</b> S (36"), M (38"), L (40"), XL (42"), XXL (44") chest.</p>
+    </div>
+    <div class="tab-panel" id="tab-reviews">
+      <div class="review">
+        <div class="review-head"><b>Arjun M.</b><span>★★★★★ · 2 weeks ago</span></div>
+        <p>Fit is exactly as described, fabric feels premium and hasn't shrunk after two washes. Ordered a second colour already.</p>
+      </div>
+      <div class="review">
+        <div class="review-head"><b>Rohan K.</b><span>★★★★☆ · 1 month ago</span></div>
+        <p>Great quality for the price. Sizing runs slightly large so I'd recommend going one size down if you like a slimmer fit.</p>
+      </div>
+      <div class="review">
+        <div class="review-head"><b>Vikram S.</b><span>★★★★★ · 1 month ago</span></div>
+        <p>Colour is even richer in person. Fast shipping too — arrived in 3 days.</p>
+      </div>
+    </div>
+
+    <!-- RELATED -->
+    <div class="sec-head" style="margin-top:80px;">
+      <div><div class="sec-eyebrow">You Might Also Like</div><h2>Related Products</h2></div>
+    </div>
+    <div class="prod-grid" id="related-grid"></div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><div class="foot-logo"><span class="cut"></span>AURA MENSWEAR</div><p class="foot-about">Modern men's streetwear engineered for movement.</p></div>
+      <div class="foot-col"><h4>Shop</h4><ul><li><a href="shop.html">Polo T-Shirts</a></li><li><a href="shop.html">Hoodies</a></li><li><a href="shop.html">Round Neck Tees</a></li><li><a href="shop.html">Drop Shoulder Tees</a></li></ul></div>
+      <div class="foot-col"><h4>Support</h4><ul><li><a href="#">Track Order</a></li><li><a href="#">Shipping & Returns</a></li><li><a href="#">Size Guide</a></li></ul></div>
+      <div class="foot-col"><h4>Company</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 AURA MENSWEAR. Made in India. All rights reserved.</span><span>Built with WordPress + WooCommerce</span></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="products-data.js"></script>
+<script>
+const id = new URLSearchParams(location.search).get('id') || 'p1';
+const p = getProduct(id);
+let selectedColor = p.colors[0];
+let selectedSize = p.sizes[Math.floor(p.sizes.length/2)];
+let qty = 1;
+
+document.getElementById('page-title').textContent = p.name + ' — AURA MENSWEAR';
+document.getElementById('crumb-cat').textContent = p.name;
+document.getElementById('main-img').src = p.gallery[0];
+document.getElementById('main-img').alt = p.name;
+document.getElementById('thumbs').innerHTML = p.gallery.map((g,i)=>`<img src="${g}" class="${i===0?'active':''}" data-i="${i}">`).join('');
+document.getElementById('p-cat').textContent = p.cat;
+document.getElementById('p-cat2').textContent = p.cat;
+document.getElementById('p-title').textContent = p.name;
+document.getElementById('p-price').innerHTML = (p.oldPrice ? `<span class="old">₹${p.oldPrice}</span>`:'') + '₹' + p.price;
+document.getElementById('p-desc').textContent = p.desc;
+document.getElementById('tab-desc-text').textContent = p.desc + ' Every piece is quality-checked before it ships, and backed by our 15-day easy return policy.';
+document.getElementById('p-sku').textContent = 'FW-' + p.id.toUpperCase();
+document.getElementById('color-sel-label').textContent = '';
+
+document.getElementById('thumbs').addEventListener('click', (e)=>{
+  if(e.target.tagName==='IMG'){
+    document.querySelectorAll('#thumbs img').forEach(t=>t.classList.remove('active'));
+    e.target.classList.add('active');
+    document.getElementById('main-img').src = e.target.src;
+  }
+});
+
+document.getElementById('color-options').innerHTML = p.colors.map((c,i)=>
+  `<div class="swatch-btn ${c===selectedColor?'selected':''}" style="background:${c}; ${c==='#F7F4EF'?'box-shadow:inset 0 0 0 1px #ccc':''}" data-color="${c}"></div>`
+).join('');
+document.querySelectorAll('#color-options .swatch-btn').forEach(sw=>{
+  sw.addEventListener('click', ()=>{
+    document.querySelectorAll('#color-options .swatch-btn').forEach(x=>x.classList.remove('selected'));
+    sw.classList.add('selected');
+    selectedColor = sw.dataset.color;
+  });
+});
+
+document.getElementById('size-options').innerHTML = p.sizes.map(s=>
+  `<div class="size-chip ${s===selectedSize?'selected':''}" data-size="${s}">${s}</div>`
+).join('');
+document.querySelectorAll('#size-options .size-chip').forEach(chip=>{
+  chip.addEventListener('click', ()=>{
+    document.querySelectorAll('#size-options .size-chip').forEach(x=>x.classList.remove('selected'));
+    chip.classList.add('selected');
+    selectedSize = chip.dataset.size;
+  });
+});
+
+document.getElementById('qty-plus').addEventListener('click', ()=>{ qty++; document.getElementById('qty-val').textContent=qty; });
+document.getElementById('qty-minus').addEventListener('click', ()=>{ if(qty>1){qty--; document.getElementById('qty-val').textContent=qty;} });
+
+function addToCartFlow(redirect){
+  window.CART.push({id:p.id, name:p.name, cat:p.cat, price:p.price, oldPrice:p.oldPrice, size:selectedSize, color:selectedColor, qty:qty, img:p.gallery[0]});
+  updateCartBadge();
+  const btn = document.getElementById('add-cart-btn');
+  const original = btn.textContent;
+  btn.textContent = 'Added ✓';
+  setTimeout(()=>{btn.textContent = original;}, 1500);
+  if(redirect) location.href='cart.html';
+}
+document.getElementById('add-cart-btn').addEventListener('click', ()=>addToCartFlow(false));
+document.getElementById('buy-now-btn').addEventListener('click', ()=>addToCartFlow(true));
+
+document.querySelectorAll('.tab-btn').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach(pnl=>pnl.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('tab-'+btn.dataset.tab).classList.add('active');
+  });
+});
+
+function cardHTML(pr){
+  return `
+  <div class="prod-card">
+    <a href="product.html?id=${pr.id}">
+      <div class="prod-thumb">
+        <img src="${pr.img}" alt="${pr.name}">
+        ${pr.badge ? `<span class="prod-badge ${pr.badge==='New'?'new':''}">${pr.badge}</span>` : ''}
+      </div>
+    </a>
+    <div class="prod-cat">${pr.cat}</div>
+    <div class="prod-name">${pr.name}</div>
+    <div class="prod-price">${pr.oldPrice ? `<span class="old">₹${pr.oldPrice}</span>`:''}₹${pr.price}</div>
+  </div>`;
+}
+const related = PRODUCTS.filter(pr=>pr.cat===p.cat && pr.id!==p.id).slice(0,4);
+document.getElementById('related-grid').innerHTML = related.map(cardHTML).join('');
+</script>
+</body>
+</html>

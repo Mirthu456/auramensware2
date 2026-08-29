@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Confirmed — AURA MENSWEAR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <nav class="nav">
+    <a href="index.html" class="logo"><span class="cut"></span>AURA<span style="color:#FF4D1C">MENSWEAR</span></a>
+    <div></div>
+    <div></div>
+  </nav>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="thankyou">
+      <div class="ty-check">✓</div>
+      <div class="sec-eyebrow" style="justify-content:center;">Order Confirmed</div>
+      <h1 style="font-size:clamp(28px,4vw,42px); margin-bottom:14px;">Thank You, Your Order Is In</h1>
+      <p style="color:#8A8680; font-size:15px;">A confirmation email with your receipt and tracking details is on its way. Here's a quick summary of your order.</p>
+
+      <div class="order-summary-card">
+        <div class="os-row"><span>Order Number</span><b id="ord-id">—</b></div>
+        <div class="os-row"><span>Order Date</span><b id="ord-date">—</b></div>
+        <div class="os-row"><span>Items</span><b id="ord-items">—</b></div>
+        <div class="os-row"><span>Payment Method</span><b>UPI / Cards / Netbanking</b></div>
+        <div class="os-row"><span>Estimated Delivery</span><b id="ord-delivery">—</b></div>
+        <div class="os-row"><span>Total Paid</span><b id="ord-total" style="color:#FF4D1C; font-size:16px;">—</b></div>
+      </div>
+
+      <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+        <a href="shop.html" class="btn btn-primary">Continue Shopping</a>
+        <a href="index.html" class="btn btn-outline">Back to Home</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-bottom" style="border-top:1px solid rgba(247,244,239,0.1); padding-top:22px;">
+      <span>© 2026 AURA MENSWEAR. Made in India. All rights reserved.</span>
+      <span>Built with WordPress + WooCommerce</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const params = new URLSearchParams(location.search);
+const orderId = params.get('order') || 'FW482913';
+const total = params.get('total') || '0';
+const items = params.get('items') || '0';
+const today = new Date();
+const delivery = new Date(today); delivery.setDate(today.getDate()+5);
+
+document.getElementById('ord-id').textContent = '#' + orderId;
+document.getElementById('ord-date').textContent = today.toLocaleDateString('en-IN', {day:'numeric', month:'long', year:'numeric'});
+document.getElementById('ord-items').textContent = items + ' item' + (items!=='1'?'s':'');
+document.getElementById('ord-delivery').textContent = delivery.toLocaleDateString('en-IN', {day:'numeric', month:'long', year:'numeric'});
+document.getElementById('ord-total').textContent = '₹' + Number(total).toLocaleString('en-IN');
+</script>
+</body>
+</html>
